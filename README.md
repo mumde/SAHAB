@@ -1,4 +1,4 @@
-# mahjong
+# MakerMV
 
 [![Build](https://github.com/pddg/CpkTools-WebUI/actions/workflows/build.yaml/badge.svg)](https://github.com/pddg/CpkTools-WebUI/actions/workflows/build.yaml)
 
